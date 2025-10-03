@@ -1,0 +1,23 @@
+python = int(input("Enter python marks"))
+stats = int(input("Enter stats marks"))
+ml = int(input("Enter ML marks"))
+ai = int(input("Ener AI marks"))
+project = int((input("Ener project marks")))
+total  = python+stats+ml+ai+project
+percentage = total/500*100
+grade = None
+if percentage>=90:
+    grade = "A+"
+elif percentage>=80:
+    grade = "A"
+elif percentage>=70:
+    grade = "B"
+elif percentage>=60:
+    grade = "C"
+elif percentage>=50:
+    grade  = "D"
+else:
+    grade  = "F"
+print(f"You have total {total} marks out of 500")
+print(f"Your percentage is {percentage}")
+print(f"Your grade is {grade}")
